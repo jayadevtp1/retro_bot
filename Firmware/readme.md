@@ -21,3 +21,7 @@
 | 18 | Power management | Dim, sleep and battery-saving modes |
 | 19 | Settings | Configure brightness, volume and behavior |
 | 20 | OTA updates | Wireless firmware update over Wi-Fi |
+
+
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/258776d3-261b-45fc-bbd0-28870cfa8b7b" />
