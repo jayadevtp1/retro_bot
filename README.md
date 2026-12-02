@@ -14,7 +14,8 @@ and emotions on a crisp 2-inch LCD screen.
 
 • Capacitive Touch Interaction: Responds to gentle taps and head pats with playful expressions and reactions.
 # Schematic & PCB
-<img width="2000" height="1414" alt="canvas" src="https://github.com/user-attachments/assets/10d76e1a-9574-4988-a58f-457d8f231c28" />
+<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/2f453e97-ad86-4c42-850f-a8ce2486b6db" />
+
 
 <img width="999" height="746" alt="pcb layer" src="https://github.com/user-attachments/assets/2e3e765f-feb5-4e4c-b0f8-354f6036e016" />
 
