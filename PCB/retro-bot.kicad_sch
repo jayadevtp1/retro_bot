@@ -8681,6 +8681,12 @@
 		(uuid "0443465b-3885-464f-8f55-a1a068e1143d")
 	)
 	(junction
+		(at 135.89 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "096e7639-d628-44aa-ba9e-1c8dd48ef3ee")
+	)
+	(junction
 		(at 21.59 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8795,6 +8801,12 @@
 		(uuid "4e0cbe08-9d1f-4504-b49c-b3960a3dee1a")
 	)
 	(junction
+		(at 146.05 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ed8d1c0-4afa-4343-9573-d841382980a6")
+	)
+	(junction
 		(at 140.97 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8853,12 +8865,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7b507017-28ff-4705-84fb-d215af84ac28")
-	)
-	(junction
-		(at 143.51 138.43)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7e37160b-4638-4287-ad4a-2a1258f13e97")
 	)
 	(junction
 		(at 40.64 180.34)
@@ -9028,7 +9034,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 170.18) (xy 125.73 170.18)
+			(xy 120.65 170.18) (xy 129.54 170.18)
 		)
 		(stroke
 			(width 0)
@@ -9378,7 +9384,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 175.26) (xy 125.73 175.26)
+			(xy 109.22 173.99) (xy 128.27 173.99)
 		)
 		(stroke
 			(width 0)
@@ -9465,6 +9471,16 @@
 			(type default)
 		)
 		(uuid "2d36cf22-dcc4-4b9c-abfa-d6b18164ec60")
+	)
+	(wire
+		(pts
+			(xy 134.62 138.43) (xy 135.89 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d3d27c7-7755-476b-b211-331522896e44")
 	)
 	(wire
 		(pts
@@ -9655,16 +9671,6 @@
 			(type default)
 		)
 		(uuid "39cdb963-bdc7-4e81-8b97-271e26991ddc")
-	)
-	(wire
-		(pts
-			(xy 135.89 138.43) (xy 143.51 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a4b5538-650a-4386-93fa-aba37ab8bdb0")
 	)
 	(wire
 		(pts
@@ -9958,6 +9964,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 138.43) (xy 146.05 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4865b27c-e53b-434e-a1be-b1f451282bae")
+	)
+	(wire
+		(pts
 			(xy 198.12 78.74) (xy 201.93 78.74)
 		)
 		(stroke
@@ -10108,7 +10124,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 180.34) (xy 125.73 180.34)
+			(xy 121.92 180.34) (xy 129.54 180.34)
 		)
 		(stroke
 			(width 0)
@@ -10165,6 +10181,16 @@
 			(type default)
 		)
 		(uuid "56ca1dac-d888-41d2-b40d-92ff39858eb8")
+	)
+	(wire
+		(pts
+			(xy 146.05 138.43) (xy 146.05 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5720d418-7b64-4ce1-a1df-c7c7af5f82d6")
 	)
 	(wire
 		(pts
@@ -10538,7 +10564,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 176.53) (xy 125.73 176.53)
+			(xy 120.65 176.53) (xy 129.54 176.53)
 		)
 		(stroke
 			(width 0)
@@ -10748,7 +10774,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 130.81) (xy 135.89 130.81)
+			(xy 146.05 130.81) (xy 135.89 130.81)
 		)
 		(stroke
 			(width 0)
@@ -10955,6 +10981,16 @@
 			(type default)
 		)
 		(uuid "99bc1919-8d90-46f5-9979-b049833fe646")
+	)
+	(wire
+		(pts
+			(xy 146.05 130.81) (xy 146.05 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a6fa9da-2cae-4aa0-9ec2-2dd631d9b4f9")
 	)
 	(wire
 		(pts
@@ -11218,7 +11254,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 176.53) (xy 125.73 177.8)
+			(xy 129.54 176.53) (xy 129.54 177.8)
 		)
 		(stroke
 			(width 0)
@@ -11558,6 +11594,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 172.72) (xy 129.54 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbbc9f5f-8f43-418c-a2fb-637319312254")
+	)
+	(wire
+		(pts
 			(xy 140.97 41.91) (xy 140.97 44.45)
 		)
 		(stroke
@@ -11588,16 +11634,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 138.43) (xy 143.51 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cde4a52b-f7a5-450a-8f22-ab2797248cf5")
-	)
-	(wire
-		(pts
 			(xy 109.22 90.17) (xy 109.22 114.3)
 		)
 		(stroke
@@ -11625,16 +11661,6 @@
 			(type default)
 		)
 		(uuid "ce950bd1-0196-41d3-93b1-43297cb72826")
-	)
-	(wire
-		(pts
-			(xy 143.51 142.24) (xy 143.51 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfd0e9ce-f941-40a1-93af-eb72459527bc")
 	)
 	(wire
 		(pts
@@ -12178,7 +12204,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 167.64) (xy 125.73 167.64)
+			(xy 120.65 167.64) (xy 129.54 167.64)
 		)
 		(stroke
 			(width 0)
@@ -12208,7 +12234,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 175.26) (xy 125.73 172.72)
+			(xy 128.27 173.99) (xy 128.27 172.72)
 		)
 		(stroke
 			(width 0)
@@ -12516,8 +12542,8 @@
 		)
 		(uuid "346b852f-888e-40f7-9590-9c6b2b8ca95f")
 	)
-	(label "GPIO17"
-		(at 110.49 175.26 180)
+	(label "GPIO6"
+		(at 109.22 173.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12586,7 +12612,7 @@
 		)
 		(uuid "4478e93f-9e5e-4cb9-8bae-338dc60aa1fa")
 	)
-	(label "GPIO16"
+	(label "GPIO8"
 		(at 143.51 124.46 0)
 		(effects
 			(font
@@ -12666,16 +12692,6 @@
 		)
 		(uuid "54bf6a28-4b0f-4dca-9396-6b535973ce8a")
 	)
-	(label "GPIO4"
-		(at 125.73 167.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "567e28b6-cafb-4aa0-8447-623fdc5d3bda")
-	)
 	(label "GPIO42"
 		(at 260.35 123.19 0)
 		(effects
@@ -12726,7 +12742,7 @@
 		)
 		(uuid "60fcf4f8-d53b-4295-8b6a-2287c7cd6083")
 	)
-	(label "GPIO4"
+	(label "GPIO7"
 		(at 143.51 129.54 0)
 		(effects
 			(font
@@ -12746,7 +12762,7 @@
 		)
 		(uuid "63bf9aad-1b43-42d7-a0f3-d81ee2e5048e")
 	)
-	(label "GPIO5"
+	(label "GPI016"
 		(at 143.51 127 0)
 		(effects
 			(font
@@ -12966,7 +12982,7 @@
 		)
 		(uuid "8a4f1f4e-5921-4ef8-b3f7-a100ff019e85")
 	)
-	(label "GPIO4"
+	(label "GPIO5"
 		(at 110.49 171.45 180)
 		(effects
 			(font
@@ -13075,16 +13091,6 @@
 			(justify left bottom)
 		)
 		(uuid "a91d71d5-bfd6-4704-b994-473ae15b4c59")
-	)
-	(label "GPIO6"
-		(at 130.81 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ac0eda6f-a060-4aa4-9000-45a051d6821e")
 	)
 	(label "GPIO5"
 		(at 161.29 63.5 0)
@@ -13296,16 +13302,6 @@
 		)
 		(uuid "d461deee-0a64-4aca-aeb2-cef5820f4725")
 	)
-	(label "GPIO5"
-		(at 125.73 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d46dd610-50d3-4aba-9636-e75458c0ff7d")
-	)
 	(label "GPIO21"
 		(at 57.15 55.88 0)
 		(effects
@@ -13316,7 +13312,7 @@
 		)
 		(uuid "d4998a44-7969-4835-a58f-a2ef2875372c")
 	)
-	(label "GPIO5"
+	(label "GPIO4"
 		(at 110.49 168.91 180)
 		(effects
 			(font
@@ -13485,16 +13481,6 @@
 			(justify left bottom)
 		)
 		(uuid "f6cf9b3e-5037-4d34-b2d2-12d0658a8098")
-	)
-	(label "GPIO7"
-		(at 125.73 172.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f8cbe8ca-dc79-4e68-a429-d78e30037314")
 	)
 	(label "GPIO21"
 		(at 260.35 151.13 0)
@@ -14510,7 +14496,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 143.51 142.24 90)
+		(at 146.05 142.24 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14520,7 +14506,7 @@
 		(dnp no)
 		(uuid "2dac7099-f5bb-4528-a541-a46a65bffcb0")
 		(property "Reference" "#PWR020"
-			(at 149.86 142.24 0)
+			(at 152.4 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14531,7 +14517,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 147.32 142.2399 90)
+			(at 149.86 142.2399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14542,7 +14528,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 143.51 142.24 0)
+			(at 146.05 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14553,7 +14539,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 142.24 0)
+			(at 146.05 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14564,7 +14550,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 143.51 142.24 0)
+			(at 146.05 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14712,7 +14698,7 @@
 	)
 	(symbol
 		(lib_id "adafruit-MAX98357:adafruit-MAX98357")
-		(at 140.97 172.72 0)
+		(at 144.78 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14723,7 +14709,7 @@
 		(fields_autoplaced yes)
 		(uuid "328d8301-2a48-43a7-b644-ad66329af23c")
 		(property "Reference" "U3"
-			(at 140.97 152.4 0)
+			(at 144.78 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14733,7 +14719,7 @@
 			)
 		)
 		(property "Value" "adafruit-MAX98357"
-			(at 140.97 154.94 0)
+			(at 144.78 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14743,7 +14729,7 @@
 			)
 		)
 		(property "Footprint" "adafruit-MAX98357:adafruit-MAX98357"
-			(at 144.145 192.405 0)
+			(at 147.955 192.405 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14754,7 +14740,7 @@
 			)
 		)
 		(property "Datasheet" "https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/overview"
-			(at 145.034 195.834 0)
+			(at 148.844 195.834 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14765,7 +14751,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 140.97 172.72 0)
+			(at 144.78 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
