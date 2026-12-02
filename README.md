@@ -6,13 +6,29 @@ and emotions on a crisp 2-inch LCD screen.
 
 # Features
 
-• Animated Facial Expressions: Displays expressive eyes and emotions on a crisp 2-inch LCD screen.
+| # | Feature | What it does |
+|---:|---|---|
+| 1 | Virtual pet | Animated eyes, expressions, blinking, idle gaze and tilt-responsive gaze |
+| 2 | AI voice assistant | Conversational answers through Gemini |
+| 3 | Voice recognition | Capture spoken requests from INMP441 |
+| 4 | Text-to-speech | Play spoken Gemini responses on MAX98357A and speaker |
+| 5 | Pomodoro timer | 25/5, 50/10 and 15/3 profiles, pause/resume, completion and saved profile/session count |
+| 6 | Health coach | Sitting/standing/movement reminders |
+| 7 | Exercise coach | Guided exercise routines and countdowns |
+| 8 | Calm SOS | Timed breathing session |
+| 9 | Weather | Internet weather display and questions |
+| 10 | Clock | NTP time/date |
+| 11 | RGB expressions | J5 RGB LED indicates pet moods |
+| 12 | Motion detection | MPU6050 tilt gaze and large-motion surprise expression |
+| 13 | PC integration | Control Windows applications |
+| 14 | PC screenshot AI | Ask Gemini about a PC screenshot |
+| 15 | Reminders | Timed task notifications |
+| 16 | Persistent memory | Save notes and preferences |
+| 17 | Battery monitoring | Percentage and charging status |
+| 18 | Power management | Dim, sleep and battery-saving modes |
+| 19 | Settings | Configure brightness, volume and behavior |
+| 20 | OTA updates | Wireless firmware update over Wi-Fi |
 
-• Built-in Voice Interaction: Listens and talks back naturally using an onboard digital mic and speaker amplifier.
-
-• Desk Utilities: Doubles as a handy desk gadget with a digital clock and ambient temperature display.
-
-• Capacitive Touch Interaction: Responds to gentle taps and head pats with playful expressions and reactions.
 # Schematic & PCB
 <img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/2f453e97-ad86-4c42-850f-a8ce2486b6db" />
 
