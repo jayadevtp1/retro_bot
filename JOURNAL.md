@@ -3,7 +3,7 @@ title: "Desktop Bot"
 github: "https://github.com/jayadevtp1/retro_bot/"
 description: "A mini AI companion robot that sits on my desk. It has an animated face, a rotating head that turns and dances, and built-in voice so I can chat. A front eye cam to see me."
 created_at: "2026-11-21"
-total_time: "15h 30m"
+total_time: "19h 18m"
 
 
 
@@ -80,9 +80,8 @@ Esp32 programing port and attach a antenna for fancy. The RGB LED is placed on t
 Added TP4056 Battery charging circuits and Some unnoticed error in the schematic and edited PCB rooting .
 Created a bom file based the PCB. I use robu.in for purchasing item
 
-
 ![](https://fabricate.hackclub-assets.com/8e8d7a33dc809bff701840a2120afb647fd8ded76e65673900e4c27c6af602d1/image-png/100.png)
-![](https://fabricate.hackclub-assets.com/f5336c00064348fe4171f2df6c7074900e8e228627ad313c2f50d67ca0915696/image-png/99.png)
+![](https://fabricate.hackclub-assets.com/4dfa661317567e6ced6e8f4a506938269546bb222e2c73b95c5e03839d5870f3/image-png/107.png)
 
 **Total time spent: 2h 30m**
 
@@ -94,3 +93,46 @@ Added some bass reflex vent on the both sides of the the model for mic and speak
 ![](https://fabricate.hackclub-assets.com/ebb143078ad13698b2849b70c2c2231d42fa5b0bc35b12bccbee79f9cf8205f0/image-png/105.png)
 
 **Total time spent: 1h**
+
+# December 2, 2026: Firmware
+<!-- fabricate:entry 4370 -->
+
+Found some issues in issue in pcb solved that and create a Arduino Firmware for my desktop bot. Add my custom library, gemini ai voice assistant,text to speech ... Like that features.
+## Retro bot
+| # | Feature | What it does |
+|---:|---|---|
+| 1 | Virtual pet | Animated eyes, expressions, blinking, idle gaze and tilt-responsive gaze |
+| 2 | AI voice assistant | Conversational answers through Gemini |
+| 3 | Voice recognition | Capture spoken requests from INMP441 |
+| 4 | Text-to-speech | Play spoken Gemini responses on MAX98357A and speaker |
+| 5 | Pomodoro timer | 25/5, 50/10 and 15/3 profiles, pause/resume, completion and saved profile/session count |
+| 6 | Health coach | Sitting/standing/movement reminders |
+| 7 | Exercise coach | Guided exercise routines and countdowns |
+| 8 | Calm SOS | Timed breathing session |
+| 9 | Weather | Internet weather display and questions |
+| 10 | Clock | NTP time/date |
+| 11 | RGB expressions | J5 RGB LED indicates pet moods |
+| 12 | Motion detection | MPU6050 tilt gaze and large-motion surprise expression |
+| 13 | PC integration | Control Windows applications |
+| 14 | PC screenshot AI | Ask Gemini about a PC screenshot |
+| 15 | Reminders | Timed task notifications |
+| 16 | Persistent memory | Save notes and preferences |
+| 17 | Battery monitoring | Percentage and charging status |
+| 18 | Power management | Dim, sleep and battery-saving modes |
+| 19 | Settings | Configure brightness, volume and behavior |
+| 20 | OTA updates | Wireless firmware update over Wi-Fi |
+
+![](https://fabricate.hackclub-assets.com/9259fbc66a910d29ec27746875235b94e2db0f55a3b231271c7e1307a9521233/image-png/106.png)
+
+**Total time spent: 3h 30m**
+
+# December 5, 2026: Reorganize CAD and manufacturing files
+<!-- fabricate:entry 4779 -->
+
+Reorganize CAD and manufacturing files correctly added . 
+Request changes have been done without modifying the actual PCB and firmware .
+Created a manufacturing folder for Gerber and stl for PCB manufacturing and  3d printing.
+
+![](https://fabricate.hackclub-assets.com/5b6ec3b2347c5677b5cfa2ee68dcf072b71e6b5ed9a77d16252b2bae9c26c8d9/image-png/108.png)
+
+**Total time spent: 18m**
