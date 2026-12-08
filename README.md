@@ -29,9 +29,10 @@ and emotions on a crisp 2-inch LCD screen.
 | 19 | Settings | Configure brightness, volume and behavior |
 | 20 | OTA updates | Wireless firmware update over Wi-Fi |
 
-# Schematic & 
+# Schematic 
 
-<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/4a961dbf-bad1-49d6-b88b-f23bc7439e9e" />
+
+<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/3d901a44-42d2-40fa-aa0d-50b1d9785241" />
 
 
 <img width="1077" height="827" alt="image" src="https://github.com/user-attachments/assets/e67ac4f3-681b-46ae-89fa-7e53a5823188" />
