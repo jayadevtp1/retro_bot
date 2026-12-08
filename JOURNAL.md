@@ -3,7 +3,7 @@ title: "Desktop Bot"
 github: "https://github.com/jayadevtp1/retro_bot/"
 description: "A mini AI companion robot that sits on my desk. It has an animated face, a rotating head that turns and dances, and built-in voice so I can chat. A front eye cam to see me."
 created_at: "2026-11-21"
-total_time: "19h 18m"
+total_time: "20h 48m"
 
 
 
@@ -133,6 +133,18 @@ Reorganize CAD and manufacturing files correctly added .
 Request changes have been done without modifying the actual PCB and firmware .
 Created a manufacturing folder for Gerber and stl for PCB manufacturing and  3d printing.
 
-![](https://fabricate.hackclub-assets.com/5b6ec3b2347c5677b5cfa2ee68dcf072b71e6b5ed9a77d16252b2bae9c26c8d9/image-png/108.png)
+![](https://fabricate.hackclub-assets.com/d36c54bc68fa992e9a1390d7ee917e26c1054bec4bb2533ef907ec5851535e55/image-png/109.png)
 
 **Total time spent: 18m**
+
+# December 8, 2026: Schematic cleanup and some changes in pcb
+<!-- fabricate:entry 5177 -->
+
+Schematic cleanup and some changes in pcb done that tell by the reviewer 
+ Gound is replace by gnd 
+Make the layout much cleaner version and net labelling 
+Solve all other errrors
+
+![](https://fabricate.hackclub-assets.com/03989a046531304dd8b4da006004c8aba00b2337bd7915e45716d26d10349f10/image-png/image.png)
+
+**Total time spent: 1h 30m**
