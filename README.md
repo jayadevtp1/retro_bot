@@ -30,10 +30,11 @@ and emotions on a crisp 2-inch LCD screen.
 | 20 | OTA updates | Wireless firmware update over Wi-Fi |
 
 # Schematic & PCB
-<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/2f453e97-ad86-4c42-850f-a8ce2486b6db" />
 
+<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/7db49d9c-7ba9-48c2-9861-3f04b962dc98" />
 
-<img width="999" height="746" alt="pcb layer" src="https://github.com/user-attachments/assets/2e3e765f-feb5-4e4c-b0f8-354f6036e016" />
+<img width="1077" height="827" alt="image" src="https://github.com/user-attachments/assets/e67ac4f3-681b-46ae-89fa-7e53a5823188" />
+
 
 <img width="740" height="493" alt="pcb" src="https://github.com/user-attachments/assets/0e1496ce-e315-4782-a15d-3305e3fd064e" />
 
