@@ -31,7 +31,7 @@ and emotions on a crisp 2-inch LCD screen.
 
 # Schematic & PCB
 
-<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/7db49d9c-7ba9-48c2-9861-3f04b962dc98" />
+<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/2f45c1a3-37c9-4e8b-bda6-2e288203ff8d" />
 
 <img width="1077" height="827" alt="image" src="https://github.com/user-attachments/assets/e67ac4f3-681b-46ae-89fa-7e53a5823188" />
 
