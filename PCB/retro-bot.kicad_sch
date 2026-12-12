@@ -9,7 +9,7 @@
 		(rev "v1.0")
 	)
 	(lib_symbols
-		(symbol "Connector:Conn_01x01_Female"
+		(symbol "Connector:Conn_01x02_Pin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -29,8 +29,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x01_Female"
-				(at 0 -2.54 0)
+			(property "Value" "Conn_01x02_Pin"
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -61,11 +61,21 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x02, script generated"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -83,7 +93,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*"
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -94,10 +104,32 @@
 					)
 				)
 			)
-			(symbol "Conn_01x01_Female_1_1"
+			(symbol "Conn_01x02_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
 				(polyline
 					(pts
-						(xy -1.27 0) (xy -0.508 0)
+						(xy 1.27 0) (xy 0.8636 0)
 					)
 					(stroke
 						(width 0.1524)
@@ -107,10 +139,10 @@
 						(type none)
 					)
 				)
-				(arc
-					(start 0 -0.508)
-					(mid -0.5058 0)
-					(end 0 0.508)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -120,7 +152,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at 5.08 0 180)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -130,6 +162,24 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8691,12 +8741,6 @@
 		(uuid "48f4b5c5-dcf6-436d-a066-64719fa9e8eb")
 	)
 	(junction
-		(at 157.48 236.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4991422a-58f1-49a6-8b89-dd939efcf807")
-	)
-	(junction
 		(at 142.24 223.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8767,6 +8811,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "878420da-dcae-4a1f-9a37-2e9816e0d680")
+	)
+	(junction
+		(at 157.48 236.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "87b4f814-9734-4313-b628-9261a516da5d")
 	)
 	(junction
 		(at 59.69 180.34)
@@ -8869,12 +8919,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eb1c186e-3f33-4157-9c60-7066cd532d65")
-	)
-	(junction
-		(at 157.48 214.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eb26d199-bfd7-4bf8-9d0d-7c3f7f2966ad")
 	)
 	(junction
 		(at 69.85 161.29)
@@ -9015,16 +9059,6 @@
 			(type default)
 		)
 		(uuid "0c2c2c72-905c-4e25-a09e-1e2fcb336931")
-	)
-	(wire
-		(pts
-			(xy 157.48 236.22) (xy 160.02 236.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d952214-dc47-49f0-b13f-378584d7b4e4")
 	)
 	(wire
 		(pts
@@ -9215,6 +9249,16 @@
 			(type default)
 		)
 		(uuid "201d2275-6e49-495a-8210-b0846da47dd8")
+	)
+	(wire
+		(pts
+			(xy 157.48 236.22) (xy 160.02 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23caabf6-a01b-4628-befa-0eea40ab2f60")
 	)
 	(wire
 		(pts
@@ -10418,7 +10462,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 214.63) (xy 157.48 214.63)
+			(xy 151.13 214.63) (xy 158.75 214.63)
 		)
 		(stroke
 			(width 0)
@@ -10668,16 +10712,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 210.82) (xy 157.48 214.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3deb431-460d-4498-9278-4c7ad619a125")
-	)
-	(wire
-		(pts
 			(xy 146.05 64.77) (xy 146.05 67.31)
 		)
 		(stroke
@@ -10765,16 +10799,6 @@
 			(type default)
 		)
 		(uuid "a8586252-1f71-48fd-bfbe-a7c59624941e")
-	)
-	(wire
-		(pts
-			(xy 157.48 214.63) (xy 158.75 214.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8c9453a-ae08-4d25-a70f-2431c60716c8")
 	)
 	(wire
 		(pts
@@ -11178,6 +11202,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 232.41) (xy 157.48 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce6ca3e1-6d9c-447b-ae39-db502ddc69a3")
+	)
+	(wire
+		(pts
 			(xy 198.12 100.33) (xy 196.85 100.33)
 		)
 		(stroke
@@ -11405,16 +11439,6 @@
 			(type default)
 		)
 		(uuid "dff88f6b-b76c-4e81-951f-e1554abb29c4")
-	)
-	(wire
-		(pts
-			(xy 157.48 236.22) (xy 157.48 242.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e03f1947-202c-4119-b620-95e95a2e67d5")
 	)
 	(wire
 		(pts
@@ -16098,84 +16122,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x01_Female")
-		(at 162.56 210.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "800e50e3-0836-4409-9ccc-1a89b7458ebf")
-		(property "Reference" "J12"
-			(at 163.83 209.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01_Female"
-			(at 163.83 212.0899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical"
-			(at 162.56 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 162.56 210.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ebfd3649-2495-416a-ace5-e0c58d14fd02")
-		)
-		(instances
-			(project "retro-bot"
-				(path "/711f019c-5302-4a08-a695-dad960d23374"
-					(reference "J12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 43.18 50.8 90)
 		(unit 1)
@@ -16250,84 +16196,6 @@
 			(project "retro-bot"
 				(path "/711f019c-5302-4a08-a695-dad960d23374"
 					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x01_Female")
-		(at 162.56 242.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "866dc50c-4ddd-4a47-a2c3-88a3fab0bf45")
-		(property "Reference" "J9"
-			(at 163.83 241.2999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01_Female"
-			(at 163.83 243.8399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical"
-			(at 162.56 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 162.56 242.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e8fe8339-a885-4a3a-97ed-c06ab3c2c585")
-		)
-		(instances
-			(project "retro-bot"
-				(path "/711f019c-5302-4a08-a695-dad960d23374"
-					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -16897,6 +16765,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 162.56 232.41 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9c150b7f-e7d5-4287-ada0-3b04e88dd8b4")
+		(property "Reference" "J7"
+			(at 163.83 229.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 163.83 232.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 162.56 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 162.56 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0274e24d-e446-469c-ada9-6acffc64bf9d")
+		)
+		(pin "1"
+			(uuid "d9f657f9-1ce6-49a6-abae-1bc894f4c1e4")
+		)
+		(instances
+			(project "retro-bot"
+				(path "/711f019c-5302-4a08-a695-dad960d23374"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 111.76 252.73 0)
 		(unit 1)
@@ -17166,7 +17116,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 			(at 44.45 155.575 0)
 			(hide yes)
 			(show_name no)
@@ -17225,84 +17175,6 @@
 			(project "retro-bot"
 				(path "/711f019c-5302-4a08-a695-dad960d23374"
 					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x01_Female")
-		(at 162.56 229.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b0e20657-85e5-4500-8787-d7549942ca07")
-		(property "Reference" "J11"
-			(at 163.83 228.5999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01_Female"
-			(at 163.83 231.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical"
-			(at 162.56 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 162.56 229.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "be5ee600-418d-4af0-a4c7-d2abbf78e492")
-		)
-		(instances
-			(project "retro-bot"
-				(path "/711f019c-5302-4a08-a695-dad960d23374"
-					(reference "J11")
 					(unit 1)
 				)
 			)
