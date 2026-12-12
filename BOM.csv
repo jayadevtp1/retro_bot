@@ -11,7 +11,7 @@ Id,Designator,Footprint,Quantity,Designation,Unit Cost (INR),Total Cost (INR),Su
 10,"J2, J3",PinHeader_1x22_P2.54mm_Vertical,2,Conn_01x22_Pin,10,20,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/
 11,J4,PinHeader_1x11_P2.54mm_Vertical,1,Conn_01x11_Pin,6,6,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/
 12,J5,PinHeader_1x04_P2.54mm_Vertical,1,Conn_01x04_Pin,4,4,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/
-13,"J6, J8, J9, J10, J11, J12",PinSocket_1x01_P2.54mm_Vertical,6,Conn_01x01_Female,5,30,https://robu.in/product/2-54mm-1x20-pin-female-single-row-straight-header-strip-pack-of-5/
+13,"J7",2 Pin JST XH Male Connector - 2.54mm pitch ,1,Conn_01x01_Female,3,3,https://quartzcomponents.com/collections/all/products/2-pin-jst-male-2-54-pitch
 14,M1,INMP441,1,INMP441,140,140,https://robu.in/product/inmp441-mems-high-precision-omnidirectional-microphone-module-i2s/
 15,"R1, R2",R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,2,5.1k,1,2,https://robu.in/product/rc0603fr-7w5k1l-yageo-200mw-thick-film-resistors-%25c2%25b11-%25c2%25b1200ppm-%25e2%2584%2583-5-1k%25cf%2589-0603-chip-resistor-surface-mount-rohs/
 16,R3,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1,1M,1,1,https://robu.in/product/rc0603fr-071ml-yageo-res-thick-film-1m-1-0-1w-0603-pack-of-10/
