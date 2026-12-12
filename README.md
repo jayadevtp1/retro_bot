@@ -31,11 +31,11 @@ and emotions on a crisp 2-inch LCD screen.
 
 # Schematic 
 
+<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/1dd7ccf0-5e2f-4db8-8462-73e3bbb409b5" />
 
-<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/3d901a44-42d2-40fa-aa0d-50b1d9785241" />
 
+<img width="974" height="734" alt="image" src="https://github.com/user-attachments/assets/e663f98a-a2a5-4a82-9299-169ea611eafa" />
 
-<img width="1077" height="827" alt="image" src="https://github.com/user-attachments/assets/e67ac4f3-681b-46ae-89fa-7e53a5823188" />
 
 <img width="1113" height="860" alt="image" src="https://github.com/user-attachments/assets/8078c55d-5c2b-4c26-98d7-5daec08feef8" />
 
