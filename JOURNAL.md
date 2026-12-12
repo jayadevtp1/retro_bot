@@ -3,7 +3,7 @@ title: "Desktop Bot"
 github: "https://github.com/jayadevtp1/retro_bot/"
 description: "A mini AI companion robot that sits on my desk. It has an animated face, a rotating head that turns and dances, and built-in voice so I can chat. A front eye cam to see me."
 created_at: "2026-11-21"
-total_time: "20h 48m"
+total_time: "21h 6m"
 
 
 
@@ -148,3 +148,13 @@ Solve all other errrors
 ![](https://fabricate.hackclub-assets.com/03989a046531304dd8b4da006004c8aba00b2337bd7915e45716d26d10349f10/image-png/image.png)
 
 **Total time spent: 1h 30m**
+
+# December 12, 2026: Changes
+<!-- fabricate:entry 5992 -->
+
+Changes that tell by the reviewer has done . Correctly placed the esp32 and upaded the footprint of  TLV75801PDBV and usb c. Add a 2 pin jst connector  for the battery . Remove unwanted 1 pin connector.
+
+
+![](https://fabricate.hackclub-assets.com/5745fc8fce169d7908aed3707ba0318d4f84e4839f41bb51e4f0900ed7a950d9/image-png/image.png)
+
+**Total time spent: 18m**
