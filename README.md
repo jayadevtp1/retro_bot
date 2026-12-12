@@ -37,11 +37,13 @@ and emotions on a crisp 2-inch LCD screen.
 <img width="974" height="734" alt="image" src="https://github.com/user-attachments/assets/4264f19d-5ad0-4963-9fda-5a4885cbf215" />
 
 
+<img width="1119" height="807" alt="image" src="https://github.com/user-attachments/assets/9bed2752-3873-4694-8716-6893c53a6244" />
 
-<img width="1113" height="860" alt="image" src="https://github.com/user-attachments/assets/8078c55d-5c2b-4c26-98d7-5daec08feef8" />
 
 
 # Final Assembly
+
+
 <img width="1045" height="663" alt="image" src="https://github.com/user-attachments/assets/3f28649a-c6bc-49b9-b1dd-9bd0f740b8b5" />
 
 
