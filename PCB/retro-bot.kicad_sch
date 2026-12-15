@@ -9534,6 +9534,12 @@
 		(uuid "4d673976-5c6c-45ad-add4-47b54a6bdae8")
 	)
 	(junction
+		(at 76.2 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "538c9217-33f2-4958-94b3-919e50deb18a")
+	)
+	(junction
 		(at 140.97 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9552,7 +9558,7 @@
 		(uuid "6bdcb736-62a9-44b7-b2c9-d4d385ca0a0e")
 	)
 	(junction
-		(at 58.42 107.95)
+		(at 58.42 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e0bd064-ced1-4160-9a64-cfa3f4f04a0b")
@@ -10245,7 +10251,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 107.95) (xy 76.2 107.95)
+			(xy 58.42 109.22) (xy 76.2 109.22)
 		)
 		(stroke
 			(width 0)
@@ -11645,6 +11651,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 109.22) (xy 76.2 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa7635de-862a-44cf-9cf0-872802e8dcd8")
+	)
+	(wire
+		(pts
 			(xy 256.54 58.42) (xy 264.16 58.42)
 		)
 		(stroke
@@ -12355,7 +12371,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 106.68) (xy 76.2 111.76)
+			(xy 76.2 106.68) (xy 76.2 109.22)
 		)
 		(stroke
 			(width 0)
@@ -13164,7 +13180,7 @@
 		(uuid "8bcd65c9-e051-4b54-845a-7edd8ad27908")
 	)
 	(label "USB+"
-		(at 67.31 107.95 0)
+		(at 67.31 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
