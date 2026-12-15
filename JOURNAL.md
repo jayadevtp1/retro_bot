@@ -3,7 +3,7 @@ title: "Desktop Bot"
 github: "https://github.com/jayadevtp1/retro_bot/"
 description: "A mini AI companion robot that sits on my desk. It has an animated face, a rotating head that turns and dances, and built-in voice so I can chat. A front eye cam to see me."
 created_at: "2026-11-21"
-total_time: "21h 6m"
+total_time: "22h 36m"
 
 
 
@@ -158,3 +158,13 @@ Changes that tell by the reviewer has done . Correctly placed the esp32 and upad
 ![](https://fabricate.hackclub-assets.com/5745fc8fce169d7908aed3707ba0318d4f84e4839f41bb51e4f0900ed7a950d9/image-png/image.png)
 
 **Total time spent: 18m**
+
+# December 15, 2026: Larger traces and Load sharing
+<!-- fabricate:entry 6356 -->
+
+Add larger traces for  5VUSB, BAT+, BAT-, 3V3 and Load Sharing circuit and a switch to turn off.
+Changes are done that requested by the reviewer. J4 pins 4 ,5 and 6 are not needed for the lcd screen.
+
+![](https://fabricate.hackclub-assets.com/b7fb76b80eea10771037bbc9ce983c72c27cad98ae664ef4cb660afbe90b304c/image-png/image.png)
+
+**Total time spent: 1h 30m**
