@@ -12554,16 +12554,6 @@
 		)
 		(uuid "2a93cb7d-0d47-42da-92a7-8c6572c46b84")
 	)
-	(label "OC"
-		(at 120.65 246.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2b9196d7-27b4-436d-b685-ae21c454d24b")
-	)
 	(label "TFT_SCLK"
 		(at 205.74 143.51 0)
 		(effects
@@ -12694,16 +12684,6 @@
 		)
 		(uuid "4ca9956f-42e0-4a9c-8e58-2ec2110afb3c")
 	)
-	(label "G1"
-		(at 127 237.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4e031be9-9471-474b-b6bc-9c07a83f8b1d")
-	)
 	(label "TFT_MOSI"
 		(at 205.74 146.05 0)
 		(effects
@@ -12713,16 +12693,6 @@
 			(justify left bottom)
 		)
 		(uuid "50e7f204-6336-45af-a64f-997fa4e553c7")
-	)
-	(label "OUTP"
-		(at 160.02 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5331369f-7fc0-47d4-b27b-627f052ff496")
 	)
 	(label "GPIO48"
 		(at 260.35 153.67 0)
@@ -12874,16 +12844,6 @@
 		)
 		(uuid "71b8ce2e-fb03-402e-b322-c04b8e8305d8")
 	)
-	(label "ESP32_EN"
-		(at 153.67 41.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "74511b21-04c8-453f-ba55-1580ea59be50")
-	)
 	(label "RGB_G"
 		(at 260.35 128.27 0)
 		(effects
@@ -12934,16 +12894,6 @@
 		)
 		(uuid "79280c7c-429b-4fd2-b7c2-ec23527d1e36")
 	)
-	(label "XDA"
-		(at 106.68 59.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7a4e2276-e595-43ad-9dfc-03851df2ff10")
-	)
 	(label "GPIO26"
 		(at 260.35 148.59 0)
 		(effects
@@ -12993,16 +12943,6 @@
 			(justify left bottom)
 		)
 		(uuid "867c2772-33ad-4706-92a8-13abb51d6f21")
-	)
-	(label "GAIN"
-		(at 160.02 180.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "87154618-bd08-4540-9ce1-18526299f8c3")
 	)
 	(label "GPIO36"
 		(at 260.35 138.43 0)
@@ -13114,16 +13054,6 @@
 		)
 		(uuid "a4a94c4a-c886-4510-b906-f3fd4f3bd985")
 	)
-	(label "G2"
-		(at 121.92 261.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a68f72a2-104f-4a24-9f56-7c6aeff066aa")
-	)
 	(label "TXD"
 		(at 196.85 43.18 0)
 		(effects
@@ -13193,16 +13123,6 @@
 			(justify left bottom)
 		)
 		(uuid "bb2f1c8f-4a75-4c93-b7c0-e38d7ad06a98")
-	)
-	(label "GPIO0"
-		(at 158.75 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bc23c965-3da1-4141-bd1c-ed6af509cb06")
 	)
 	(label "GPIO39"
 		(at 201.93 76.2 0)
@@ -13404,16 +13324,6 @@
 		)
 		(uuid "d9ddcb9f-c215-45ab-9646-359216b8eb1a")
 	)
-	(label "XCL"
-		(at 106.68 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "da3eac2e-2cb6-4130-869b-60ddd68bdeb9")
-	)
 	(label "MIC_WS"
 		(at 133.35 130.81 180)
 		(effects
@@ -13433,16 +13343,6 @@
 			(justify left bottom)
 		)
 		(uuid "dcad02a9-752a-4537-b3f2-e21cb6955ec3")
-	)
-	(label "OUTN"
-		(at 160.02 172.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e0b21bf8-3d3a-4d04-b86c-ad3d08f2dfdc")
 	)
 	(label "TXD"
 		(at 260.35 120.65 0)
@@ -13563,16 +13463,6 @@
 			(justify right bottom)
 		)
 		(uuid "f4ff6e9c-7e6e-45ba-8ad3-b37c0d19eece")
-	)
-	(label "S1"
-		(at 135.89 236.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f6cf9b3e-5037-4d34-b2d2-12d0658a8098")
 	)
 	(label "RGB_B"
 		(at 260.35 151.13 0)
