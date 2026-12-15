@@ -7,14 +7,14 @@ Id,Designator,Footprint,Quantity,Designation,Unit Cost (INR),Total Cost (INR),Su
 6,D1,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,1,RED,1,1,https://robu.in/product/ltst-c170krkt-lite-on-20ma-54mcd-colorless-transparent-lens-55%E2%84%8385%E2%84%83-631nm-red-130-75mw-2v-0805-led-indication-discrete-rohs/
 7,D2,LED_0603_1608Metric,1,LED,1,1,https://robu.in/product/ntl-led-red-clear-0603-smd/
 8,D3,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,1,GREEN,2,2,https://robu.in/product/17-21-ghc-yr1s2-3t-everlight-green-528nm-led-indication-discrete-3-3v-0805-2012-metric/
-9,D4,D_SOD-123,1,SS14,1.42,1.42,https://www.ktron.in/product/ss14-diode-sod-123/
+9,D4,D_SOD-123,1,SS14,1.42,1.42,https://robu.in/product/1n5819w-kexin-40v-600mv1a-1a-sod-123-schottky-diodes-rohs/
 10,J1,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,1,USB_C_Receptacle_USB2.0_16P,76.44,76.44,https://www.digikey.in/en/product-highlight/g/gct/usb-type-c-sockets
 11,"J2, J3",PinHeader_1x22_P2.54mm_Vertical,2,Conn_01x22_Pin,10,20,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/
-12,J4,PinHeader_1x11_P2.54mm_Vertical,1,Conn_01x11_Pin,6,6,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/
-13,J5,PinHeader_1x04_P2.54mm_Vertical,1,Conn_01x04_Pin,4,4,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/
-14,J6,PinHeader_1x06_P2.54mm_Vertical,1,Conn_01x06_Pin,0,0,https://www.digikey.in/en/products/filter/rectangular-connectors/headers-male-pins/314
-15,J7,PinHeader_1x02_P2.54mm_Vertical,1,Conn_01x02_Pin,3,3,https://evelta.com/categories/connectors/headers-wire-housing-connectors/
-16,Q1,SOT-23,1,AO3401A,3.36,3.36,https://circuitcomps.com/collections/transistors/products/ao3401a-p-channel-mosfet-sot-23-30v-4a-low-rdson
+12,J4,PinHeader_1x11_P2.54mm_Vertical,1,Conn_01x11_Pin,6,6,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-long-header-strip-pack-of-3/
+13,J5,PinHeader_1x04_P2.54mm_Vertical,1,Conn_01x04_Pin,4,4,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-long-header-strip-pack-of-3/
+14,J6,PinHeader_1x06_P2.54mm_Vertical,1,Conn_01x06_Pin,0,0,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-long-header-strip-pack-of-3/
+15,J7,PinHeader_1x02_P2.54mm_Vertical,1,Conn_01x02_Pin,3,3,https://quartzcomponents.com/collections/all/products/2-pin-jst-male-2-54-pitch
+16,Q1,SOT-23,1,AO3401A,3.36,3.36,https://robu.in/product/ao3401a-umwyoutai-semiconductor-co-ltd-30v-4-2a-50m%cf%8910v-1-4w-400mv-1-piece-p-channel-sot-23-mosfets-rohs/
 17,"R1, R2",R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,2,5.1k,1,2,https://robu.in/product/rc0603fr-7w5k1l-yageo-200mw-thick-film-resistors-%25c2%25b11-%25c2%25b1200ppm-%25e2%2584%2583-5-1k%25cf%2589-0603-chip-resistor-surface-mount-rohs/
 18,R3,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1,1M,1,1,https://robu.in/product/rc0603fr-071ml-yageo-res-thick-film-1m-1-0-1w-0603-pack-of-10/
 19,R4,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1,200k,1,1,https://robu.in/product/rt0603brd07200kl-yageo-res-thin-film-0603-200k-ohm-0-1-0-1w1-10w-%C2%B125ppm-c-pad-smd-t-r/
@@ -25,7 +25,7 @@ Id,Designator,Footprint,Quantity,Designation,Unit Cost (INR),Total Cost (INR),Su
 24,"R14, R18",R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,2,10k,1,2,https://robu.in/product/rc0805fr-0710kl-yageo-res-thick-film-0805-10k-ohm-1-0-125w1-8w-%C2%B1100ppm-c-pad-smd-t-r/
 25,R16,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,1,0R,1,1,https://robu.in/product/rc1206jr-070rl-yageo-zero-ohm-resistor-jumper-1206-3216-metric-thick-film-250-mw-2-a-surface-mount-device-pack-of-10/
 26,R17,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1,100,1,1,https://robu.in/product/100-ohm-1-4w-0805-surface-mount-chip-resistor-10-pcs/
-27,SW1,PinSocket_1x02_P2.54mm_Vertical,1,SW_SPST,0,0,https://evelta.com/categories/connectors/headers-wire-housing-connectors/
+27,SW1,PinSocket_1x02_P2.54mm_Vertical,1,SW_SPST,5,5,https://robu.in/product/ss-12f25g5-slide-1p2t-straight-switchheight5mm/
 28,U1,DIO_DT1240-04LP-7,1,D3V3XA4B10LP,23,23,https://robu.in/product/d3v3xa4b10lp-7-diodes-incorporated-4a8-20us-24w-9-4v-5v-3-3v-udfn2510-10-esd-and-surge-protection-tvs-esd-rohs/
 29,U3,adafruit-MAX98357,1,adafruit-MAX98357,179,179,https://robu.in/product/bgamax98357-i2s-amplifier-breakout-interface-decoder-module-without-soldering/
 30,U4,XCVR_ESP32-S3-MINI-1-N8,1,ESP32-S3-MINI-1-N8,279,279,https://robu.in/product/espressif-esp32-s3-mini-1-n8-module/
