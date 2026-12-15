@@ -37,6 +37,7 @@ Id,Designator,Footprint,Quantity,Designation,Unit Cost (INR),Total Cost (INR),Su
 36,BT1,Battery_LiPo_1S_WireLeads,1,3.7V_1500mAh_LiPo_KP683040,249,249,https://quartzcomponents.com/products/3-7v-1500mah-li-po-rechargeable-battery
 37,Q1,SOT-23,1,AO3401A,3.37,3.37,https://robu.in/product/ao3401a-umwyoutai-semiconductor-co-ltd-30v-4-2a-50m%cf%8910v-1-4w-400mv-1-piece-p-channel-sot-23-mosfets-rohs/
 38,D4,D_SOD-123,1,1N5819W,2.34,2.34,https://robu.in/product/1n5819w-kexin-40v-600mv1a-1a-sod-123-schottky-diodes-rohs/
+39,SW1,PinHeader_1x02_P2.54mm_Vertical,1,SW_SPDT,4.30,4.30,https://robu.in/product/ss-12f25g5-slide-1p2t-straight-switchheight5mm/
 TOTAL,Components only,,,,,1858.77,
 39,PCB1,PCB_Fabrication_Green_1.6mm_OSP (Incl. Shipping),5,Gerber_Y8 (JLCPCB - $11.91 USD),221.35,1106.73,https://jlcpcb.com
 TOTAL,Including PCB cost,,,,,2965.50,$31.89
