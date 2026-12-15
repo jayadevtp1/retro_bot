@@ -3,7 +3,7 @@ Id,Designator,Footprint,Quantity,Designation,Unit Cost (INR),Total Cost (INR),Su
 2,"C1, C3, C7",C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,3,10uF,2,6,https://robu.in/product/grm188r61e106ka73d-murata-smd-multilayer-ceramic-capacitor-10-%C2%B5f-25-v-0603-1608-metric-%C2%B1-10-x5r-grm-series/
 3,"C2, C9",C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,2,0.1uF,2,4,https://robu.in/product/c0805c104k1racauto-kemet-smd-multilayer-ceramic-capacitor-aec-q200-0-1-%C2%B5f-100-v-0805-2012-metric-%C2%B1-10-x7r/
 4,"C4, C5, C6",C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,3,0.1uF,2,6,https://robu.in/product/c0603c104m5ractu-kemet-smd-multilayer-ceramic-capacitor-0-1-%c2%b5f-50-v-0603-1608-metric-%c2%b1-20-x7r-c-series-kemet/
-5,"C8, C10",C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,2,10uF,3,6,https://robu.in/product/c0805c106k3pactu-kemet-smd-multilayer-ceramic-capacitor-10-%C2%B5f-25-v-0805-2012-metric-%C2%B1-10-x5r-c-series-kemet/
+5,"C8, C10",C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,2,10uF,3,6,https://robu.in/product/c0805c106m3pactu-kemet-smd-multilayer-ceramic-capacitor-10-%c2%b5f-25-v-0805-2012-metric-%c2%b1-20-x5r-c-series-kemet/
 6,D1,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,1,RED,1,1,https://robu.in/product/ltst-c170krkt-lite-on-20ma-54mcd-colorless-transparent-lens-55%E2%84%8385%E2%84%83-631nm-red-130-75mw-2v-0805-led-indication-discrete-rohs/
 7,D2,LED_0603_1608Metric,1,LED,1,1,https://robu.in/product/ntl-led-red-clear-0603-smd/
 8,D3,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,1,GREEN,2,2,https://robu.in/product/17-21-ghc-yr1s2-3t-everlight-green-528nm-led-indication-discrete-3-3v-0805-2012-metric/
