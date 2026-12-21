@@ -3,7 +3,7 @@ title: "Desktop Bot"
 github: "https://github.com/jayadevtp1/retro_bot/"
 description: "A mini AI companion robot that sits on my desk. It has an animated face, a rotating head that turns and dances, and built-in voice so I can chat. A front eye cam to see me."
 created_at: "2026-11-21"
-total_time: "22h 36m"
+total_time: "23h 6m"
 
 
 
@@ -168,3 +168,13 @@ Changes are done that requested by the reviewer. J4 pins 4 ,5 and 6 are not need
 ![](https://fabricate.hackclub-assets.com/b7fb76b80eea10771037bbc9ce983c72c27cad98ae664ef4cb660afbe90b304c/image-png/image.png)
 
 **Total time spent: 1h 30m**
+
+# December 21, 2026: Reviewer suggested changes done
+<!-- fabricate:entry 7197 -->
+
+I've completed the changes suggested by the reviewer added decoupling capacitors to U3 and U5, and lowered the LDO feedback resistors to 100k and 20k.
+ 
+
+![](https://fabricate.hackclub-assets.com/5bcb807a418033a07e4e97a64b64aa36a083c5c21c7595f6b3c3e897938c0fad/image-png/image.png)
+
+**Total time spent: 30m**
