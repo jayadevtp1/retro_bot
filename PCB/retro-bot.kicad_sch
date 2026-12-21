@@ -9048,12 +9048,6 @@
 		(uuid "6f154271-da2d-43b4-91b3-4429032d6dc9")
 	)
 	(junction
-		(at 55.88 214.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "712738e5-49a2-4002-b3e6-07c0ea13d35a")
-	)
-	(junction
 		(at 59.69 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9345,6 +9339,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 217.17) (xy 57.15 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a514cda-d5bf-4116-87da-0de857d11d7c")
+	)
+	(wire
+		(pts
 			(xy 256.54 55.88) (xy 264.16 55.88)
 		)
 		(stroke
@@ -9542,16 +9546,6 @@
 			(type default)
 		)
 		(uuid "23caabf6-a01b-4628-befa-0eea40ab2f60")
-	)
-	(wire
-		(pts
-			(xy 55.88 214.63) (xy 55.88 217.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23d3cbd7-da2a-4a9f-af6d-86a84245498d")
 	)
 	(wire
 		(pts
@@ -10725,6 +10719,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 214.63) (xy 54.61 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83c8a197-ee59-42b7-89f0-c9d8ca8b35d8")
+	)
+	(wire
+		(pts
 			(xy 133.35 88.9) (xy 133.35 96.52)
 		)
 		(stroke
@@ -10782,16 +10786,6 @@
 			(type default)
 		)
 		(uuid "88240539-411b-40eb-a0ae-dbee0fed58e6")
-	)
-	(wire
-		(pts
-			(xy 57.15 217.17) (xy 55.88 217.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88bd7220-6ee7-4189-9991-12c83a435429")
 	)
 	(wire
 		(pts
@@ -11242,6 +11236,16 @@
 			(type default)
 		)
 		(uuid "ad3bb766-dd7c-467b-bfcc-13cdf9365fe5")
+	)
+	(wire
+		(pts
+			(xy 54.61 214.63) (xy 54.61 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "add35b36-c8b1-4680-8f89-1a8bb40cff09")
 	)
 	(wire
 		(pts
@@ -20930,6 +20934,84 @@
 			(project "retro-bot"
 				(path "/711f019c-5302-4a08-a695-dad960d23374"
 					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 48.26 214.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f9e22cd3-5468-46a8-b671-cf69ac1b0728")
+		(property "Reference" "#PWR034"
+			(at 48.26 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 48.26 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 48.26 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cfac8ab3-5576-4693-9600-7b9a7c564250")
+		)
+		(instances
+			(project "retro-bot"
+				(path "/711f019c-5302-4a08-a695-dad960d23374"
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
