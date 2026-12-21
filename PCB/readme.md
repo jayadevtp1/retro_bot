@@ -1,5 +1,5 @@
 # Retro-bot PCB
-<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/259e0b25-ccff-4c72-b20a-51ac670b991a" />
+<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/109efbc2-2636-450c-bf18-b652c9bfcd18" />
 
 
 <img width="1041" height="761" alt="image" src="https://github.com/user-attachments/assets/b327e475-4d4d-4f06-bcd3-b254f0fdcfa6" />
