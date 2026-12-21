@@ -30,7 +30,7 @@ and emotions on a crisp 2-inch LCD screen.
 | 20 | OTA updates | Wireless firmware update over Wi-Fi |
 
 # Schematic 
-<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/18d0975a-a6b9-4d8c-b91f-fcab2942d945" />
+<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/5d74e25c-cddb-4f03-bb73-b4a79572d6d7" />
 
 
 
