@@ -3,7 +3,7 @@ title: "Desktop Bot"
 github: "https://github.com/jayadevtp1/retro_bot/"
 description: "A mini AI companion robot that sits on my desk. It has an animated face, a rotating head that turns and dances, and built-in voice so I can chat. A front eye cam to see me."
 created_at: "2026-11-21"
-total_time: "23h 6m"
+total_time: "23h 24m"
 
 
 
@@ -178,3 +178,12 @@ I've completed the changes suggested by the reviewer added decoupling capacitors
 ![](https://fabricate.hackclub-assets.com/5bcb807a418033a07e4e97a64b64aa36a083c5c21c7595f6b3c3e897938c0fad/image-png/image.png)
 
 **Total time spent: 30m**
+
+# December 21, 2026 (entry 2): Connection errror
+<!-- fabricate:entry 7273 -->
+
+changes suggested by the reviewer added . There happened a unidentified connection error in U6 pin 9 solved that in schematic and updated the PCB and Gerber .
+
+![](https://fabricate.hackclub-assets.com/149ad1772c49030e982bfbd16e746e6fdad85ebe38df1230b30f689712a75fad/image-jpeg/143.jpg)
+
+**Total time spent: 18m**
