@@ -3,7 +3,7 @@ title: "Desktop Bot"
 github: "https://github.com/jayadevtp1/retro_bot/"
 description: "A mini AI companion robot that sits on my desk. It has an animated face, a rotating head that turns and dances, and built-in voice so I can chat. A front eye cam to see me."
 created_at: "2026-11-21"
-total_time: "23h 24m"
+total_time: "24h 24m"
 
 
 
@@ -187,3 +187,11 @@ changes suggested by the reviewer added . There happened a unidentified connecti
 ![](https://fabricate.hackclub-assets.com/149ad1772c49030e982bfbd16e746e6fdad85ebe38df1230b30f689712a75fad/image-jpeg/143.jpg)
 
 **Total time spent: 18m**
+
+# December 30, 2026: Unnoticed Error
+<!-- fabricate:entry 8557 -->
+
+![](https://fabricate.hackclub-assets.com/02bf1b729e5133202dbb4e612dd969d2111aab5c4d422f7bf398d336be7391b3/image-png/image.png)
+Solve the problem that suggested by the reviewer . And maded so changes in schematic and bom also. I think now it is fine. The pullup resistor in esp32 is also there .
+
+**Total time spent: 1h**
