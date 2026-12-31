@@ -8716,6 +8716,12 @@
 		(uuid "48f4b5c5-dcf6-436d-a066-64719fa9e8eb")
 	)
 	(junction
+		(at 35.56 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b44f62a-5793-4831-8a7f-50fc01a40db0")
+	)
+	(junction
 		(at 142.24 223.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10189,7 +10195,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 173.99) (xy 36.83 173.99)
+			(xy 31.75 173.99) (xy 35.56 173.99)
 		)
 		(stroke
 			(width 0)
@@ -10959,16 +10965,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 176.53) (xy 130.81 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad1c0375-9555-48be-825c-b96e4a0823e0")
-	)
-	(wire
-		(pts
 			(xy 110.49 168.91) (xy 120.65 168.91)
 		)
 		(stroke
@@ -11056,6 +11052,16 @@
 			(type default)
 		)
 		(uuid "b5ca9773-70ea-4ad3-a133-c091db6da138")
+	)
+	(wire
+		(pts
+			(xy 35.56 173.99) (xy 36.83 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5d7c275-bf73-46f0-89bc-2dbb85df80ac")
 	)
 	(wire
 		(pts
@@ -11216,6 +11222,16 @@
 			(type default)
 		)
 		(uuid "c4b91147-7570-41ec-bb79-bee42408a45b")
+	)
+	(wire
+		(pts
+			(xy 130.81 176.53) (xy 130.81 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4d61cec-3894-41e6-bfc2-ea7b15a13c59")
 	)
 	(wire
 		(pts
@@ -20677,6 +20693,84 @@
 			(project "retro-bot"
 				(path "/711f019c-5302-4a08-a695-dad960d23374"
 					(reference "RESET1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 35.56 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f0d8e1fb-22b3-4d51-a7b3-b658a70aab93")
+		(property "Reference" "#FLG05"
+			(at 35.56 172.085 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 35.56 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 35.56 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ecd98e5-b006-4ac5-a925-13a235bd0395")
+		)
+		(instances
+			(project "retro-bot"
+				(path "/711f019c-5302-4a08-a695-dad960d23374"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
