@@ -3,7 +3,7 @@ title: "Desktop Bot"
 github: "https://github.com/jayadevtp1/retro_bot/"
 description: "A mini AI companion robot that sits on my desk. It has an animated face, a rotating head that turns and dances, and built-in voice so I can chat. A front eye cam to see me."
 created_at: "2026-11-21"
-total_time: "24h 24m"
+total_time: "24h 54m"
 
 
 
@@ -195,3 +195,12 @@ changes suggested by the reviewer added . There happened a unidentified connecti
 Solve the problem that suggested by the reviewer . And maded so changes in schematic and bom also. I think now it is fine. The pullup resistor in esp32 is also there .
 
 **Total time spent: 1h**
+
+# December 31, 2026: Solved all DRC and ERC error
+<!-- fabricate:entry 8631 -->
+
+Solved all DRC and ERC error in the PCB .Changes the minimum thickness of all wire to 0.2mm  that was my major issues.In ERC pwr_flag is not add ... .
+
+![](https://fabricate.hackclub-assets.com/7d1c14465d20bcc724dcbc871303ce4c55030a77b9410b9014c30ff22678d562/image-jpeg/152.jpg)
+
+**Total time spent: 30m**
