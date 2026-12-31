@@ -6302,14 +6302,17 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:TLV75801PDBV"
+		(symbol "Regulator_Linear:TLV75733PDBV"
+			(pin_names
+				(offset 0.254)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -3.81 6.35 0)
+				(at -3.81 5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -6318,8 +6321,8 @@
 					)
 				)
 			)
-			(property "Value" "TLV75801PDBV"
-				(at 0 6.35 0)
+			(property "Value" "TLV75733PDBV"
+				(at 0 5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -6341,7 +6344,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv758p.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv757p.pdf"
 				(at 0 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6352,7 +6355,7 @@
 					)
 				)
 			)
-			(property "Description" "500mA Low-Dropout Linear Regulator, Adjustable Output, SOT-23-5"
+			(property "Description" "1A Low IQ Small Size Low Dropout Voltage Regulator, Fixed Output 3.3V, SOT-23-5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6363,7 +6366,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "ldo positive"
+			(property "ki_keywords" "LDO Regulator Fixed Positive"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6385,10 +6388,10 @@
 					)
 				)
 			)
-			(symbol "TLV75801PDBV_0_1"
+			(symbol "TLV75733PDBV_0_1"
 				(rectangle
-					(start 5.08 -5.08)
-					(end -5.08 5.08)
+					(start -5.08 4.445)
+					(end 5.08 -5.08)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -6398,7 +6401,7 @@
 					)
 				)
 			)
-			(symbol "TLV75801PDBV_1_1"
+			(symbol "TLV75733PDBV_1_1"
 				(pin power_in line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -6453,10 +6456,11 @@
 						)
 					)
 				)
-				(pin input line
-					(at 7.62 -2.54 180)
+				(pin no_connect line
+					(at 5.08 0 180)
 					(length 2.54)
-					(name "FB"
+					(hide yes)
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8680,7 +8684,7 @@
 		(uuid "2ece6565-adb4-44b7-b0a8-8fb6518731f1")
 	)
 	(junction
-		(at 44.45 180.34)
+		(at 49.53 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "352fa9a7-4796-4d7c-8aff-e2e31c5dd828")
@@ -8752,12 +8756,6 @@
 		(uuid "69290142-5860-4101-ae8f-f75fc85e13ef")
 	)
 	(junction
-		(at 59.69 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6bdcb736-62a9-44b7-b2c9-d4d385ca0a0e")
-	)
-	(junction
 		(at 58.42 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8768,12 +8766,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6f154271-da2d-43b4-91b3-4429032d6dc9")
-	)
-	(junction
-		(at 59.69 180.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "72f20e19-937e-4756-a265-25470107c048")
 	)
 	(junction
 		(at 106.68 64.77)
@@ -8792,6 +8784,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "834202a6-b966-40ab-a1e3-e13a5b0f3fac")
+	)
+	(junction
+		(at 196.85 214.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "85f465c7-2b9d-440e-938a-7c76f9388b5d")
 	)
 	(junction
 		(at 58.42 104.14)
@@ -8882,12 +8880,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e8207b06-a733-4a50-bd1c-12a562f579bb")
-	)
-	(junction
-		(at 59.69 161.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eb1c186e-3f33-4157-9c60-7066cd532d65")
 	)
 	(junction
 		(at 80.01 111.76)
@@ -9045,7 +9037,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 180.34) (xy 44.45 180.34)
+			(xy 38.1 180.34) (xy 69.85 180.34)
 		)
 		(stroke
 			(width 0)
@@ -9205,7 +9197,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 171.45) (xy 44.45 180.34)
+			(xy 49.53 171.45) (xy 49.53 180.34)
 		)
 		(stroke
 			(width 0)
@@ -9245,16 +9237,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 161.29) (xy 69.85 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c23b8c2-539a-4bf2-9e6f-33764e017404")
-	)
-	(wire
-		(pts
 			(xy 198.12 83.82) (xy 201.93 83.82)
 		)
 		(stroke
@@ -9272,16 +9254,6 @@
 			(type default)
 		)
 		(uuid "23caabf6-a01b-4628-befa-0eea40ab2f60")
-	)
-	(wire
-		(pts
-			(xy 52.07 166.37) (xy 53.34 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "245b22dd-65c6-4b35-aa78-fae56030f4bc")
 	)
 	(wire
 		(pts
@@ -9362,16 +9334,6 @@
 			(type default)
 		)
 		(uuid "2d69c8fb-3426-4093-a6d6-a0ae789153bf")
-	)
-	(wire
-		(pts
-			(xy 53.34 166.37) (xy 53.34 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2df4d5f9-42eb-40f9-87ea-febc7ee78cd8")
 	)
 	(wire
 		(pts
@@ -9725,16 +9687,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 171.45) (xy 59.69 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43cfd8db-7363-4417-bab2-cb1f305e0363")
-	)
-	(wire
-		(pts
 			(xy 133.35 96.52) (xy 167.64 96.52)
 		)
 		(stroke
@@ -9872,16 +9824,6 @@
 			(type default)
 		)
 		(uuid "4c1e3abf-ba1e-4469-9bb8-333c49db7183")
-	)
-	(wire
-		(pts
-			(xy 59.69 168.91) (xy 59.69 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d2acda4-dc29-470d-8f19-b53cb7f52a9f")
 	)
 	(wire
 		(pts
@@ -10175,16 +10117,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 177.8) (xy 59.69 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67bd268f-bc4a-4f10-9c91-3817600cc9f5")
-	)
-	(wire
-		(pts
 			(xy 133.35 83.82) (xy 133.35 81.28)
 		)
 		(stroke
@@ -10335,16 +10267,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 171.45) (xy 59.69 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7521fabd-337a-4961-8611-c95176d7556f")
-	)
-	(wire
-		(pts
 			(xy 127 237.49) (xy 129.54 237.49)
 		)
 		(stroke
@@ -10365,6 +10287,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 210.82) (xy 185.42 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "761829cf-1114-4e65-aca7-f8c57d789c14")
+	)
+	(wire
+		(pts
 			(xy 36.83 58.42) (xy 39.37 58.42)
 		)
 		(stroke
@@ -10382,16 +10314,6 @@
 			(type default)
 		)
 		(uuid "7c65aaf5-9d21-4c0f-ab64-d2c0e1dfe0d2")
-	)
-	(wire
-		(pts
-			(xy 59.69 161.29) (xy 59.69 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7df379fc-2f94-4fa9-bfa5-1d45f3ff9ef7")
 	)
 	(wire
 		(pts
@@ -10602,16 +10524,6 @@
 			(type default)
 		)
 		(uuid "902d8044-a2c6-46d6-a704-87719e766fd4")
-	)
-	(wire
-		(pts
-			(xy 44.45 180.34) (xy 59.69 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "904db3b5-eb1f-44be-ab64-5b265088a537")
 	)
 	(wire
 		(pts
@@ -11055,7 +10967,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 173.99) (xy 36.83 173.99)
+			(xy 35.56 172.72) (xy 41.91 172.72)
 		)
 		(stroke
 			(width 0)
@@ -11235,6 +11147,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 214.63) (xy 196.85 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c81f1441-11b9-4f1c-bbce-387fcd9c66d6")
+	)
+	(wire
+		(pts
 			(xy 254 143.51) (xy 260.35 143.51)
 		)
 		(stroke
@@ -11255,7 +11177,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 161.29) (xy 59.69 161.29)
+			(xy 57.15 161.29) (xy 69.85 161.29)
 		)
 		(stroke
 			(width 0)
@@ -11325,7 +11247,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 161.29) (xy 36.83 161.29)
+			(xy 33.02 161.29) (xy 41.91 161.29)
 		)
 		(stroke
 			(width 0)
@@ -11485,7 +11407,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 163.83) (xy 36.83 173.99)
+			(xy 41.91 163.83) (xy 41.91 172.72)
 		)
 		(stroke
 			(width 0)
@@ -11665,13 +11587,13 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 180.34) (xy 69.85 180.34)
+			(xy 35.56 172.72) (xy 35.56 173.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e52fa6ae-9123-44b7-a62b-475101010874")
+		(uuid "e58f69e7-77fa-4fab-a355-2e58d30a5640")
 	)
 	(wire
 		(pts
@@ -12614,7 +12536,7 @@
 		(uuid "965a8ca0-75d5-4446-993e-514cbc01c798")
 	)
 	(label "sw_vcc"
-		(at 36.83 173.99 0)
+		(at 41.91 172.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14223,8 +14145,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 59.69 175.26 0)
+		(lib_id "Regulator_Linear:TLV75733PDBV")
+		(at 49.53 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14233,31 +14155,41 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2a50bbdf-671e-4f24-99f0-04849f6584d0")
-		(property "Reference" "R4"
-			(at 62.23 173.9899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "20k"
-			(at 62.23 176.5299 0)
+		(uuid "2b0e0003-2162-4a67-9756-b67820136cee")
+		(property "Reference" "U2"
+			(at 49.53 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 59.69 175.26 0)
+		(property "Value" "TLV75733PDBV"
+			(at 49.53 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 49.53 155.575 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv757p.pdf"
+			(at 49.53 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14267,8 +14199,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 59.69 175.26 0)
+		(property "Description" "1A Low IQ Small Size Low Dropout Voltage Regulator, Fixed Output 3.3V, SOT-23-5"
+			(at 49.53 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14278,27 +14210,25 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 59.69 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(pin "5"
+			(uuid "ecac1474-eabb-4245-a0e4-d037de9564b3")
+		)
+		(pin "3"
+			(uuid "8bc4db70-cd83-4804-9f58-875db7bc3ccd")
+		)
+		(pin "4"
+			(uuid "71bf3e9f-a3fe-4925-b04b-8517713ed7b2")
 		)
 		(pin "2"
-			(uuid "f803b9fd-80d1-4b38-9970-c4d97caeef46")
+			(uuid "5a18b47d-b9bb-4dfd-99bd-40d7bf2c07a7")
 		)
 		(pin "1"
-			(uuid "2697876d-a023-4558-8ca2-a13b5f07b4d3")
+			(uuid "db2ebcda-1940-46f0-a357-0bbd95a387e1")
 		)
 		(instances
 			(project "retro-bot"
 				(path "/711f019c-5302-4a08-a695-dad960d23374"
-					(reference "R4")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -15268,88 +15198,6 @@
 			(project "retro-bot"
 				(path "/711f019c-5302-4a08-a695-dad960d23374"
 					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 59.69 166.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "512b6b42-467e-49a4-bd2e-fd39308d8631")
-		(property "Reference" "R3"
-			(at 62.23 165.0999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 62.23 167.6399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 59.69 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 59.69 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f190c47f-d25b-47e6-880d-7901af4c3d32")
-		)
-		(pin "1"
-			(uuid "7d1b1344-9f33-40f6-bcff-c3b78289ad96")
-		)
-		(instances
-			(project "retro-bot"
-				(path "/711f019c-5302-4a08-a695-dad960d23374"
-					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -17864,84 +17712,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 185.42 210.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b10ac016-d798-4183-be3a-27178ad8878b")
-		(property "Reference" "#PWR033"
-			(at 185.42 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 185.42 217.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 185.42 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 185.42 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "82466106-5fbd-4971-b281-1c318c252e0d")
-		)
-		(instances
-			(project "retro-bot"
-				(path "/711f019c-5302-4a08-a695-dad960d23374"
-					(reference "#PWR033")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 67.31 97.79 90)
 		(unit 1)
@@ -18461,7 +18231,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "1.5 kΩ"
 			(at 80.01 222.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18494,7 +18264,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 80.01 222.25 0)
+			(at 78.486 228.854 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19096,7 +18866,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "caf2ddde-b58f-4ee4-b2a6-f9d4c231d31b")
 		(property "Reference" "Q1"
 			(at 166.37 209.5499 0)
@@ -20161,7 +19930,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
 			(at 26.67 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -20700,7 +20469,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 35.56 173.99 0)
+		(at 35.56 173.99 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20711,7 +20480,7 @@
 		(fields_autoplaced yes)
 		(uuid "f0d8e1fb-22b3-4d51-a7b3-b658a70aab93")
 		(property "Reference" "#FLG05"
-			(at 35.56 172.085 0)
+			(at 35.56 175.895 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20722,13 +20491,14 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 35.56 168.91 0)
+			(at 38.1 175.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -20926,96 +20696,6 @@
 			(project "retro-bot"
 				(path "/711f019c-5302-4a08-a695-dad960d23374"
 					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Linear:TLV75801PDBV")
-		(at 44.45 163.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f8e09c90-c484-4bef-b5a5-7377ec9c4966")
-		(property "Reference" "U9"
-			(at 44.45 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TLV75801PDBV"
-			(at 44.45 156.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 44.45 155.575 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv758p.pdf"
-			(at 44.45 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "500mA Low-Dropout Linear Regulator, Adjustable Output, SOT-23-5"
-			(at 44.45 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c1a08ab1-18ca-41f6-a47a-2ea068ad8e54")
-		)
-		(pin "4"
-			(uuid "38dcd014-1f08-49ef-8c0d-c8b7191929a9")
-		)
-		(pin "5"
-			(uuid "bbf59ee6-d213-43cb-b3cc-cf7983eb1db7")
-		)
-		(pin "3"
-			(uuid "448e2a0c-5067-4453-a0fe-2dba3e5208d8")
-		)
-		(pin "1"
-			(uuid "d04f5734-1192-45d7-b43c-c0ae732359e1")
-		)
-		(instances
-			(project "retro-bot"
-				(path "/711f019c-5302-4a08-a695-dad960d23374"
-					(reference "U9")
 					(unit 1)
 				)
 			)
