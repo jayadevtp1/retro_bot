@@ -40,5 +40,5 @@ Id,Designator,Footprint,Quantity,Designation,Unit Cost (INR),Total Cost (INR),Su
 39,SW1,PinHeader_1x02_P2.54mm_Vertical,1,SW_SPDT,4.30,4.30,https://robu.in/product/ss-12f25g5-slide-1p2t-straight-switchheight5mm/
 TOTAL,Components only,,,,,1863.49,
 40,PCB1,PCB_Fabrication_Green_1.6mm_OSP (Incl. Shipping),5,Gerber_Y8 (JLCPCB - $11.91 USD),221.35,1106.73,https://jlcpcb.com
-41,3d printing,3d printing (Incl. Shipping),1,stl),10$,10$,#printing-legion
+41,3d printing,3d printing (Incl. Shipping),1,stl,10$,10$,#printing-legion
 TOTAL,Including PCB cost,,,,,3933.43,$41.94
