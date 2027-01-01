@@ -33,11 +33,11 @@ and emotions on a crisp 2-inch LCD screen.
 <img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/0d0a654f-6d63-429e-9f47-3e0110fa4244" />
 
 
-
+# PCB
 <img width="887" height="669" alt="image" src="https://github.com/user-attachments/assets/1f5a6417-8ef3-41eb-b5e5-732e6a9a826e" />
 
 
-
+# 3D PCB
 <img width="1116" height="868" alt="image" src="https://github.com/user-attachments/assets/b39434f5-2e89-43d4-aec5-94798d6062c2" />
 
 
