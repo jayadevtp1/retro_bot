@@ -53,4 +53,4 @@ and emotions on a crisp 2-inch LCD screen.
 <img width="571" height="386" alt="backview" src="https://github.com/user-attachments/assets/4e2d5d9b-7752-4f2f-8793-adf4b2057b3d" />
 
 
-[View 3D Model on Onshape](https://cad.onshape.com/documents/b384097d63c29cb8298b3673/w/42a7b60cffdc7035646c4bc2/e/aa97d84ef35b61c53376f549)
+[View 3D Model on Onshape](https://cad.onshape.com/documents/b384097d63c29cb8298b3673/w/42a7b60cffdc7035646c4bc2/e/7395230dc7d1d9750be83a19?renderMode=0&uiState=6b3884bcc16c32a44bca4cb3)
